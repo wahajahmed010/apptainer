@@ -79,6 +79,8 @@ Source14: https://github.com/plougher/squashfs-tools/archive/%{squashfs_tools_ve
 %endif
 %if "%{?PRoot_version}" != ""
 Source15: https://github.com/rootless-containers/PRoot/archive/v%{PRoot_version}/PRoot-%{PRoot_version}.tar.gz
+# URL: https://github.com/proot-me/PRoot/pull/375
+Patch124: PRoot-riscv64.patch
 %endif
 
 # This Conflicts is in case someone tries to install the main apptainer
